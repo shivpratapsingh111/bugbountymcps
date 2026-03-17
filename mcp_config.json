@@ -1,0 +1,105 @@
+{
+
+  "mcpServers": {
+    "playwright-burp-0": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--browser=chrome",
+        "--proxy-server=http://127.0.0.1:8080",
+        "--ignore-https-errors",
+        "--user-data-dir=pw-burp"
+      ]
+    },
+    "playwright-burp-1": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--browser=chrome",
+        "--proxy-server=http://127.0.0.1:8080",
+        "--ignore-https-errors",
+        "--user-data-dir=pw-burp-1"
+      ]
+    },
+    "playwright-burp-2": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--browser=chrome",
+        "--proxy-server=http://127.0.0.1:8080",
+        "--ignore-https-errors",
+        "--user-data-dir=pw-burp-2"
+      ]
+    },
+    "playwright-burp-3": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--browser=chrome",
+        "--proxy-server=http://127.0.0.1:8080",
+        "--ignore-https-errors",
+        "--user-data-dir=pw-burp-3"
+      ]
+    },
+    "playwright-burp-4": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--browser=chrome",
+        "--proxy-server=http://127.0.0.1:8080",
+        "--ignore-https-errors",
+        "--user-data-dir=pw-burp-4"
+      ]
+    },
+    "playwright-zap": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--browser=chrome",
+        "--proxy-server=http://127.0.0.1:8081",
+        "--ignore-https-errors",
+        "--user-data-dir=pw-zap"
+      ]
+    },
+    "proxy-burp": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "burp_mcp.py"
+      ],
+      "env": {
+        "BURP_API_URL": "http://127.0.0.1:1337",
+        "BURP_API_KEY": "nan8dUkiSn1yWpYwOh9erGW7KQBjWDZx",
+        "BURP_PROXY_HOST": "127.0.0.1",
+        "BURP_PROXY_PORT": "8080"
+      }
+    },
+    "proxy-zap": {
+      "command": "python",
+      "args": [
+        "zap_mcp.py"
+      ],
+      "env": {
+        "ZAP_API_URL": "http://127.0.0.1:8081",
+        "ZAP_API_KEY": "k9ba75ij49lt6010t8pelbrubu"
+      }
+    },
+    "adb": {
+      "command": "python",
+      "args": ["-m", "src.server"],
+      "cwd": "adb-mcp-python"
+    }
+  }
+}

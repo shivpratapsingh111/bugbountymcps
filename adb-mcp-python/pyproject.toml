@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=75.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adb-mcp"
+version = "0.1.1"
+description = "MCP server for Android Debug Bridge (ADB) interactions in Python"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+keywords = ["mcp", "adb", "android", "llm", "mcp-server"]
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+adb-mcp = "src.server:main"
