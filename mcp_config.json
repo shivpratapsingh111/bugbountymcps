@@ -1,83 +1,94 @@
 {
-
   "mcpServers": {
     "playwright-burp-0": {
       "type": "stdio",
-      "command": "npx",
+      "command": "cmd",
       "args": [
+        "/c",
+        "npx",
         "-y",
         "@playwright/mcp@latest",
         "--browser=chrome",
         "--proxy-server=http://127.0.0.1:8080",
         "--ignore-https-errors",
-        "--user-data-dir=pw-burp"
+        "--user-data-dir=C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\pw-burp"
       ]
     },
     "playwright-burp-1": {
       "type": "stdio",
-      "command": "npx",
+      "command": "cmd",
       "args": [
+        "/c",
+        "npx",
         "-y",
         "@playwright/mcp@latest",
         "--browser=chrome",
         "--proxy-server=http://127.0.0.1:8080",
         "--ignore-https-errors",
-        "--user-data-dir=pw-burp-1"
+        "--user-data-dir=C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\pw-burp-1"
       ]
     },
     "playwright-burp-2": {
       "type": "stdio",
-      "command": "npx",
+      "command": "cmd",
       "args": [
+        "/c",
+        "npx",
         "-y",
         "@playwright/mcp@latest",
         "--browser=chrome",
         "--proxy-server=http://127.0.0.1:8080",
         "--ignore-https-errors",
-        "--user-data-dir=pw-burp-2"
+        "--user-data-dir=C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\pw-burp-2"
       ]
     },
     "playwright-burp-3": {
       "type": "stdio",
-      "command": "npx",
+      "command": "cmd",
       "args": [
+        "/c",
+        "npx",
         "-y",
         "@playwright/mcp@latest",
         "--browser=chrome",
         "--proxy-server=http://127.0.0.1:8080",
         "--ignore-https-errors",
-        "--user-data-dir=pw-burp-3"
+        "--user-data-dir=C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\pw-burp-3"
       ]
     },
     "playwright-burp-4": {
       "type": "stdio",
-      "command": "npx",
+      "command": "cmd",
       "args": [
+        "/c",
+        "npx",
         "-y",
         "@playwright/mcp@latest",
         "--browser=chrome",
         "--proxy-server=http://127.0.0.1:8080",
         "--ignore-https-errors",
-        "--user-data-dir=pw-burp-4"
+        "--user-data-dir=C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\pw-burp-4"
       ]
     },
     "playwright-zap": {
       "type": "stdio",
-      "command": "npx",
+      "command": "cmd",
       "args": [
+        "/c",
+        "npx",
         "-y",
         "@playwright/mcp@latest",
         "--browser=chrome",
         "--proxy-server=http://127.0.0.1:8081",
         "--ignore-https-errors",
-        "--user-data-dir=pw-zap"
+        "--user-data-dir=C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\pw-zap"
       ]
     },
     "proxy-burp": {
       "type": "stdio",
       "command": "python",
       "args": [
-        "burp_mcp.py"
+        "C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\mcps\\burp_mcp.py"
       ],
       "env": {
         "BURP_API_URL": "http://127.0.0.1:1337",
@@ -87,9 +98,10 @@
       }
     },
     "proxy-zap": {
+      "type": "stdio",
       "command": "python",
       "args": [
-        "zap_mcp.py"
+        "C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\mcps\\zap_mcp.py"
       ],
       "env": {
         "ZAP_API_URL": "http://127.0.0.1:8081",
@@ -97,9 +109,36 @@
       }
     },
     "adb": {
-      "command": "python",
-      "args": ["-m", "src.server"],
-      "cwd": "adb-mcp-python"
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "cd /d C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\mcps\\adb-mcp-python && python -m src.server"
+      ]
+    },
+    "jadx": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "cd /d C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\mcps\\jadx_mcp && python -m src.server"
+      ],
+      "env": {
+        "JADX_PATH": "jadx",
+        "JADX_OUTPUT_DIR": ""
+      }
+    },
+    "apktool": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "cd /d C:\\Users\\shivp\\Documents\\work\\bounty_pipeline_env\\mcps\\apktool_mcp && python -m src.server"
+      ],
+      "env": {
+        "APKTOOL_PATH": "apktool",
+        "APKTOOL_OUTPUT_DIR": ""
+      }
     }
   }
 }
