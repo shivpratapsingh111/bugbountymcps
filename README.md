@@ -5,6 +5,8 @@ This repo contains files needed to setup mcps for bug bounty:
 - ZAP MCP
 - ADB MCP
 
+---
+
 - `mcp_config.json`: this file contains the claude code config for Mcp setup.
 - `burp_mcp.py`: Mcp server for burp, port 8080
 - `zap_mcp.py`: Mcp server for zap, port 8081
